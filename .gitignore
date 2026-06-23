@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+dist/
+*.egg-info/
+.env
+.DS_Store
+graphrag_workspace/cache/
+graphrag_workspace/output/
+graphrag_workspace/logs/
